@@ -1,0 +1,214 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.encabezado {
+  background: linear-gradient(135deg, #123c69, #2563eb);
+  color: white;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.encabezado h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+}
+
+.encabezado p {
+  margin: 5px 0;
+  font-size: 18px;
+}
+
+.encabezado span {
+  font-size: 14px;
+}
+
+.contenido {
+  width: 92%;
+  max-width: 1200px;
+  margin: 30px auto;
+  flex: 1;
+}
+
+.bienvenida,
+.resumen,
+.filtros,
+.formulario,
+.listado {
+  background: white;
+  padding: 24px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0000000d;
+}
+
+h2, h3 {
+  color: #123c69;
+  margin-top: 0;
+}
+
+.filtros,
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: white;
+  color: #1e293b;
+  font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #2563eb;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  filter: brightness(0.9);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-nuevo {
+  margin-top: 15px;
+}
+
+.btn-editar {
+  background: #047857;
+}
+
+.btn-eliminar {
+  background: #dc2626;
+}
+
+.acciones {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tabla-contenedor {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  background: #123c69;
+  color: white;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.sin-resultados {
+  text-align: center;
+  padding: 25px;
+  background: white;
+  border-radius: 8px;
+}
+
+footer {
+  background: #123c69;
+  color: white;
+  text-align: center;
+  padding: 18px;
+}
+
+@media (max-width: 600px) {
+  .encabezado h1 {
+    font-size: 25px;
+  }
+
+  .contenido {
+    width: 94%;
+  }
+
+  .bienvenida,
+  .resumen,
+  .filtros,
+  .formulario,
+  .listado {
+    padding: 16px;
+  }
+
+  th, td {
+    padding: 10px;
+    font-size: 13px;
+  }
+}.app {
+  width: 100%;
+  min-width: 0;
+}
+
+.contenido {
+  min-width: 0;
+}
+
+.tabla-contenedor {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+  .encabezado,
+  .contenido {
+    overflow-wrap: anywhere;
+  }
+
+  .bienvenida h2 {
+    font-size: 22px;
+  }
+
+  table {
+    min-width: 650px;
+  }
+}
