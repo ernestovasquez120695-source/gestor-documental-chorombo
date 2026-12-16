@@ -1,16 +1,48 @@
-# React + Vite
+# Gestor Documental Chorombo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Descripción
+Aplicación web desarrollada para la gestión de documentos institucionales de la Escuela Básica G-733 Chorombo Bajo, ubicada en María Pinto.
 
-Currently, two official plugins are available:
+## Funcionalidades
+- Registro, consulta, edición y eliminación de documentos.
+- Búsqueda por título.
+- Filtrado por tipo de documento.
+- Validación de formularios.
+- Almacenamiento local mediante LocalStorage.
+- Diseño adaptable a dispositivos móviles.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologías utilizadas
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Node.js
+- Git
 
-## React Compiler
+## Instalación y ejecución
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Instalar las dependencias:
 
-## Expanding the ESLint configuration
+```bash
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Ejecutar la aplicación:
+
+```bash
+npm run dev
+```
+
+Acceder a http://localhost:5173
+
+## Arquitectura
+El proyecto utiliza componentes reutilizables, hooks personalizados y una capa de servicios que simula las operaciones CRUD mediante almacenamiento local, sin conexión a un backend real.
+
+## Autor
+Ernesto Vásquez
+
+Técnico en Programación y Análisis de Sistemas.
+Instituto Profesional San Sebastián.
+Desarrollo Frontend - Unidad 3.
+Diciembre 2026.
