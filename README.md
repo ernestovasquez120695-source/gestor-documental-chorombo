@@ -98,3 +98,11 @@ priorizando la usabilidad en dispositivos móviles.
 
 El proyecto fue desarrollado individualmente, gestionando
 las decisiones técnicas y el control de versiones mediante Git.
+## Repositorio del proyecto
+
+Nombre del equipo: Vásquez Ernesto.
+Integrante: Ernesto Vásquez.
+Modalidad: Individual.
+
+Repositorio GitHub:
+https://github.com/ernestovasquez120695-source/gestor-documental-chorombo
